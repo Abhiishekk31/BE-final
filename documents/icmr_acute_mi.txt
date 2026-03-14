@@ -1,0 +1,105 @@
+ICMR GUIDELINES ON ACUTE MYOCARDIAL INFARCTION (AMI) MANAGEMENT
+================================================================
+Reference: Indian Council of Medical Research (ICMR) — National Guidelines for Acute Coronary Syndrome Management, 2021
+
+SECTION 1: RECOGNITION AND INITIAL ASSESSMENT
+
+Symptoms of Acute MI (Indian population considerations):
+- Classic presentation: Crushing chest pain radiating to left arm, jaw, or back
+- Atypical presentations more common in Indian women and diabetic patients:
+  * Epigastric pain (often confused with acidity/gastritis)
+  * Breathlessness without chest pain
+  * Unexplained fatigue or diaphoresis
+  * Nausea and vomiting
+
+Indian-specific risk factors for MI:
+- High prevalence of metabolic syndrome (estimated 30-35% in urban India)
+- Premature CAD: Indians develop heart attacks 10 years earlier than Western populations
+- Elevated Lipoprotein(a) levels — genetically more prevalent in South Asians
+- High consumption of trans-fats (vanaspati ghee) and refined carbohydrates
+- Rising prevalence of diabetes mellitus (estimated 77 million adults in India)
+- Tobacco use: both smoking and smokeless tobacco (gutka, khaini) increase MI risk
+
+SECTION 2: EMERGENCY PROTOCOL — GOLDEN HOUR
+
+Time is Muscle — ICMR Protocol:
+- Target: First medical contact within 60 minutes of symptom onset
+- Call emergency services: Dial 108 (National Ambulance Service) or 112
+
+Immediate Management (within first 10 minutes):
+1. 12-lead ECG within 10 minutes of arrival
+2. Aspirin 325 mg (chewed, not swallowed whole)
+3. Sublingual Nitroglycerin 0.4 mg (if systolic BP > 90 mmHg)
+4. Oxygen supplementation if SpO2 < 94%
+5. IV access and continuous cardiac monitoring
+6. Morphine 2-4 mg IV for pain relief (if not responsive to nitro)
+
+SECTION 3: REPERFUSION STRATEGY
+
+ST-Elevation MI (STEMI):
+Primary PCI (Percutaneous Coronary Intervention):
+- Preferred if available within 120 minutes of first medical contact
+- Door-to-balloon time target: < 90 minutes
+- Available in major urban centers (tier-1 and tier-2 cities)
+
+Thrombolytic Therapy:
+- When PCI not available within 120 minutes (common in rural India)
+- ICMR-recommended agents:
+  * Streptokinase 1.5 million units IV over 60 minutes (most cost-effective, widely available)
+  * Tenecteplase (weight-based dosing) — preferred for pre-hospital thrombolysis
+- Door-to-needle time target: < 30 minutes
+- Consider pharmaco-invasive strategy: thrombolysis + transfer for PCI within 3-24 hours
+
+Non-ST-Elevation MI (NSTEMI):
+- Risk stratification using TIMI or GRACE score
+- High-risk: Early invasive strategy within 24 hours
+- Low-risk: Conservative management with medical therapy
+
+SECTION 4: SECONDARY PREVENTION — POST-MI MEDICATIONS
+
+Mandatory medications (unless contraindicated) — ICMR recommendation:
+
+1. Dual Antiplatelet Therapy (DAPT):
+   - Aspirin 75-150 mg/day (lifelong)
+   - Clopidogrel 75 mg/day OR Ticagrelor 90 mg twice daily (for 12 months)
+
+2. Statin Therapy:
+   - High-intensity: Atorvastatin 40-80 mg/day OR Rosuvastatin 20-40 mg/day
+   - Target LDL: < 70 mg/dL (< 55 mg/dL for very high risk)
+   - Indians may respond to lower statin doses; start Atorvastatin 40 mg
+
+3. Beta-Blockers:
+   - Metoprolol Succinate 25-200 mg/day OR Carvedilol 3.125-25 mg twice daily
+   - Continue for at least 1 year post-MI (indefinitely if LV dysfunction)
+
+4. ACE Inhibitors / ARBs:
+   - Ramipril 2.5-10 mg/day OR Enalapril 5-20 mg/day
+   - Especially important for patients with reduced ejection fraction or diabetes
+
+5. Additional considerations:
+   - Eplerenone 25-50 mg/day if EF ≤ 40% and heart failure symptoms
+   - Proton pump inhibitor (Pantoprazole 40 mg) for GI protection with DAPT
+
+SECTION 5: CARDIAC BIOMARKERS
+
+Diagnostic markers to order:
+- Troponin I or Troponin T (high-sensitivity preferred)
+  * Serial measurements at 0, 3, and 6 hours
+  * Diagnostic threshold: > 99th percentile of upper reference limit
+- CK-MB: Less specific, useful when troponin not available
+- BNP/NT-proBNP: For heart failure assessment post-MI
+
+Target timelines:
+- Troponin rise: 3-6 hours after MI onset
+- Peak troponin: 12-24 hours
+- Normalization: 7-14 days
+
+SECTION 6: TRANSFER PROTOCOLS FOR RURAL INDIA
+
+Hub-and-Spoke Model (ICMR recommendation):
+- Spoke centers (PHCs, CHCs): Initial stabilization, thrombolysis, and transfer
+- Hub centers (District/Tertiary hospitals): PCI-capable centers
+- Target transfer time from spoke to hub: < 2 hours
+- Telemedicine consultation for real-time ECG interpretation
+
+Citation: ICMR National Guidelines for Acute Coronary Syndrome Management, 2021. Indian Council of Medical Research, New Delhi.

@@ -1,0 +1,138 @@
+CSI GUIDELINES ON CARDIAC REHABILITATION IN INDIA
+===================================================
+Reference: Cardiological Society of India (CSI) — Consensus Statement on Cardiac Rehabilitation, 2022
+
+SECTION 1: OVERVIEW AND PHASES OF CARDIAC REHABILITATION
+
+The CSI recommends a structured, phased cardiac rehabilitation program for all patients following acute coronary events, PCI, or CABG surgery.
+
+Phase I — Inpatient Rehabilitation (Hospital stay):
+- Early mobilization within 12-24 hours if hemodynamically stable
+- Gentle range-of-motion exercises
+- Patient education on disease, medications, and lifestyle changes
+- Psychological assessment for anxiety and depression
+- Duration: 3-7 days (average hospital stay for MI in India)
+
+Phase II — Early Outpatient Rehabilitation (Weeks 2-12):
+- Supervised exercise sessions: 3 times/week, 30-45 minutes each
+- Gradually progressive exercise intensity
+- ECG-monitored exercise for first 4 weeks (if available)
+- Target heart rate: 60-80% of heart rate reserve (Karvonen method)
+- Continue patient and family education
+
+Phase III — Maintenance (3 months onwards — lifelong):
+- Independent exercise program
+- Community-based exercise groups
+- Regular follow-up with cardiologist
+- Annual risk factor reassessment
+
+SECTION 2: EXERCISE PRESCRIPTION FOR INDIAN PATIENTS
+
+Aerobic Exercise:
+- Type: Brisk walking (most accessible in Indian context), cycling, swimming
+- Frequency: 5 days/week minimum
+- Duration: 30-60 minutes per session
+- Intensity: Moderate (Borg Scale 12-14, able to talk but not sing)
+- In Indian climate: Early morning (5-7 AM) or evening (6-8 PM) to avoid heat
+
+Resistance Training:
+- Start after 4-6 weeks post-MI (with medical clearance)
+- Light weights or resistance bands
+- 2-3 days/week, 8-10 major muscle groups
+- 10-15 repetitions per set, 1-2 sets
+- Avoid Valsalva maneuver (holding breath during lifting)
+
+Yoga (CSI Endorsed):
+- Gentle Hatha Yoga is recommended as complementary therapy
+- Beneficial asanas: Tadasana, Vrikshasana, Trikonasana, Shavasana
+- Pranayama: Anulom-Vilom (alternate nostril breathing), Bhramari
+- AVOID: Sirsasana (headstand), vigorous Surya Namaskar, hot yoga
+- Yoga has shown 20-30% improvement in quality of life scores in Indian cardiac patients (CSI 2020 study)
+
+SECTION 3: INDIAN HEART-HEALTHY DIET — CSI RECOMMENDATIONS
+
+Daily Nutritional Targets:
+- Calories: 1800-2200 kcal/day (based on activity level)
+- Protein: 0.8-1.0 g/kg body weight/day
+- Total fat: < 25% of total calories
+- Saturated fat: < 7% of total calories
+- Trans fat: 0% (completely avoid vanaspati ghee and bakery products)
+- Sodium: < 5 g/day (< 2 g/day for heart failure patients)
+- Fiber: 25-30 g/day
+
+Recommended Indian Foods:
+- Whole grains: Ragi (finger millet), jowar (sorghum), bajra (pearl millet), oats, brown rice
+- Pulses and legumes: Moong dal, masoor dal, chana, rajma (in moderation)
+- Vegetables: Lauki (bottle gourd), palak (spinach), methi (fenugreek), karela (bitter gourd)
+- Fruits: Amla (Indian gooseberry — rich in Vitamin C), papaya, guava, pomegranate
+- Healthy fats: Mustard oil (moderate), flaxseeds (alsi), walnuts (akhrot), almonds
+- Spices with cardioprotective properties: Turmeric (haldi), garlic (lehsun), ginger (adrak)
+
+Foods to AVOID or LIMIT:
+- Vanaspati ghee (hydrogenated fat) — COMPLETELY AVOID
+- Deep-fried foods: pakora, samosa, puri (limit to once/week maximum)
+- Excessive ghee and butter: Use < 2 teaspoons/day
+- Pickles and papad: High sodium content
+- Processed meats and ready-to-eat meals
+- Sugary drinks: Cola, packaged fruit juices, sweetened lassi
+- Excessive tea with sugar: Limit to 2 cups/day, minimal sugar
+- Bakery products: Biscuits, cakes, pastries (contain trans fats)
+
+Sample Heart-Healthy Indian Meal Plan:
+Morning (6:00 AM): Warm water with lemon, 5 soaked almonds
+Breakfast (8:00 AM): Ragi dosa with coconut chutney OR Oats upma with vegetables
+Mid-morning (10:30 AM): One seasonal fruit (papaya/guava)
+Lunch (1:00 PM): 2 roti (multigrain) + dal + sabzi + small bowl of curd + salad
+Evening snack (4:00 PM): Green tea + roasted chana or makhana
+Dinner (7:30 PM): 1 roti + light sabzi + bowl of moong dal soup
+Bedtime (9:30 PM): Warm turmeric milk (haldi doodh) — use low-fat milk
+
+SECTION 4: RISK FACTOR MANAGEMENT
+
+Smoking Cessation:
+- CSI strongly recommends complete cessation of all tobacco products
+- This includes bidi, cigarettes, hookah, gutka, khaini, and pan masala
+- Nicotine replacement therapy (patches, gums) available in India
+- Varenicline and Bupropion may be prescribed by physician
+- Quitline number: 1800-11-2356 (Toll-free, Government of India)
+- Risk of recurrent MI reduces by 50% within 1 year of quitting
+
+Diabetes Management:
+- Target HbA1c: < 7% (< 6.5% if achievable without hypoglycemia)
+- Metformin: First-line agent (unless contraindicated — eGFR < 30)
+- SGLT2 inhibitors (Dapagliflozin, Empagliflozin): Proven cardiovascular benefit
+- GLP-1 receptor agonists (Liraglutide): Also cardioprotective
+- Regular HbA1c monitoring every 3 months
+
+Lipid Management:
+- Target LDL: < 70 mg/dL post-MI (< 55 mg/dL for recurrent events)
+- High-intensity statin therapy mandatory unless contraindicated
+- If LDL not at target: Add Ezetimibe 10 mg/day
+- Omega-3 fatty acids (Icosapent ethyl) for elevated triglycerides
+- Annual lipid panel monitoring
+
+Weight Management:
+- Target BMI: 18.5-23 kg/m² (Asian-Indian criteria — lower than Western)
+- Waist circumference targets: < 90 cm (men), < 80 cm (women)
+- Weight loss of 5-10% can significantly improve cardiovascular risk profile
+
+SECTION 5: PSYCHOLOGICAL SUPPORT
+
+- Depression screening with PHQ-9 at discharge and at 1-month follow-up
+- Prevalence of post-MI depression in India: 25-35%
+- Cognitive Behavioral Therapy (CBT) recommended for moderate depression
+- SSRIs (Sertraline preferred) for major depression post-MI
+- Family counseling — involve spouse and family in rehabilitation
+- Support groups and cardiac rehabilitation communities
+
+SECTION 6: RED FLAGS — WHEN TO SEEK EMERGENCY CARE
+
+Patients should immediately call 108 or visit the nearest hospital if they experience:
+- Recurrent chest pain or pressure not relieved by nitroglycerin
+- Sudden severe breathlessness
+- Palpitations lasting more than 15 minutes
+- Fainting or near-fainting episodes
+- Sudden weakness on one side of the body (possible stroke)
+- Unexplained swelling of legs or abdomen
+
+Citation: CSI Consensus Statement on Cardiac Rehabilitation, 2022. Cardiological Society of India, Mumbai.

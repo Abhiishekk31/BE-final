@@ -1,0 +1,79 @@
+ICMR GUIDELINES ON HYPERTENSION MANAGEMENT IN THE INDIAN POPULATION
+=====================================================================
+Reference: Indian Council of Medical Research (ICMR) — Guidelines for Management of Hypertension, 2020 Edition
+
+SECTION 1: CLASSIFICATION OF BLOOD PRESSURE
+
+Blood pressure categories for Indian adults (as per ICMR norms):
+- Normal: Systolic < 120 mmHg AND Diastolic < 80 mmHg
+- Elevated: Systolic 120–129 mmHg AND Diastolic < 80 mmHg
+- Stage 1 Hypertension: Systolic 130–139 mmHg OR Diastolic 80–89 mmHg
+- Stage 2 Hypertension: Systolic ≥ 140 mmHg OR Diastolic ≥ 90 mmHg
+- Hypertensive Crisis: Systolic > 180 mmHg AND/OR Diastolic > 120 mmHg
+
+Note: Indian population tends to have higher prevalence of salt-sensitive hypertension due to dietary patterns rich in sodium (pickles, papad, processed foods).
+
+SECTION 2: PHARMACOTHERAPY — FIRST-LINE AGENTS
+
+ICMR recommends a stepwise approach:
+
+Step 1 — Monotherapy:
+- ACE Inhibitors (e.g., Enalapril 5–10 mg/day, Ramipril 2.5–5 mg/day)
+- Calcium Channel Blockers (e.g., Amlodipine 5 mg/day) — preferred in elderly Indian patients
+- Thiazide Diuretics (e.g., Hydrochlorothiazide 12.5–25 mg/day) — effective in salt-sensitive hypertension
+
+Step 2 — Dual Combination:
+- ACE Inhibitor + CCB (preferred combination for Indian patients)
+- ACE Inhibitor + Thiazide Diuretic
+
+Step 3 — Triple Therapy:
+- ACE Inhibitor + CCB + Thiazide Diuretic
+
+Step 4 — Resistant Hypertension:
+- Add Spironolactone 25–50 mg/day
+- Referral to hypertension specialist
+
+SECTION 3: LIFESTYLE MODIFICATIONS (INDIAN CONTEXT)
+
+Dietary Recommendations:
+- Reduce salt intake to < 5 g/day (current Indian average is 10–11 g/day)
+- Adopt a modified DASH diet emphasizing Indian foods: ragi, jowar, bajra, dal, seasonal vegetables
+- Reduce consumption of pickles (achar), papad, processed snacks, and instant noodles
+- Increase potassium-rich foods: banana, coconut water, sweet potato, spinach (palak)
+- Reduce oil consumption: switch to mustard oil or olive oil, limit vanaspati ghee
+- Limit alcohol: ≤ 2 standard drinks/day for men, ≤ 1 for women
+
+Physical Activity:
+- Minimum 150 minutes/week of moderate-intensity exercise (brisk walking, cycling)
+- Include yoga and pranayama — specifically Shavasana and Anulom-Vilom have shown reduction in systolic BP by 5–10 mmHg in Indian studies (ICMR 2018 trial)
+- Regular morning walks of 30 minutes have been shown to reduce BP by an average of 4–9 mmHg
+
+Stress Management:
+- Meditation and deep breathing exercises recommended
+- Address occupational stress — a major contributor in urban Indian populations
+
+SECTION 4: MONITORING AND FOLLOW-UP
+
+- Home blood pressure monitoring recommended with validated devices
+- Follow-up visits: every 2 weeks until target BP achieved, then every 3 months
+- Target BP: < 130/80 mmHg for most adults, < 140/90 mmHg for elderly (> 65 years)
+- Annual screening for end-organ damage: serum creatinine, urine albumin, ECG, fundoscopy
+
+SECTION 5: SPECIAL POPULATIONS IN INDIA
+
+Diabetic Hypertensives:
+- Target BP: < 130/80 mmHg
+- Preferred agents: ACE Inhibitors or ARBs (renoprotective)
+- Avoid beta-blockers as first-line (may mask hypoglycemia)
+
+Pregnant Women:
+- Labetalol is first-line for gestational hypertension
+- Methyldopa is second-line
+- ACE Inhibitors and ARBs are CONTRAINDICATED in pregnancy
+
+Chronic Kidney Disease:
+- Target BP: < 130/80 mmHg
+- ACE Inhibitors or ARBs recommended for proteinuric CKD
+- Monitor serum potassium and creatinine regularly
+
+Citation: ICMR Guidelines for Management of Hypertension, 2020. Indian Council of Medical Research, New Delhi.
